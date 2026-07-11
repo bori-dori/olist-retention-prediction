@@ -413,8 +413,6 @@ olist-retention-project/
 │   └── 09_product_delivery_review_insights.sql
 │
 ├── data/
-│   ├── raw/
-│   ├── cleaned/
 │   ├── feature_data/
 │   ├── reports/
 │   ├── eda_outputs/
@@ -422,11 +420,18 @@ olist-retention-project/
 │   └── model_outputs/
 │
 └── README.md
-```
-
-Raw source files and large intermediate datasets may be excluded from version control.
 
 ---
+
+## Data Availability
+
+The raw Olist dataset is not included in this repository because of its size.
+
+The original dataset can be downloaded from Kaggle:
+
+https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+
+After downloading, place the raw CSV files in the local data directory before running the notebooks.
 
 ## Technology Stack
 
