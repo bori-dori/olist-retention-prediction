@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+scipy
+statsmodels
+scikit-learn
+xgboost
+joblib
+pyarrow
+jupyter
+ipython
