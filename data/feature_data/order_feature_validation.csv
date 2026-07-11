@@ -1,0 +1,6 @@
+metric,value
+Valid commercial orders,98207
+Order feature rows,98207
+Unique order IDs,98207
+Duplicated order IDs,0
+Missing customer unique IDs,0

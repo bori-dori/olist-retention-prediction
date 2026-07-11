@@ -1,0 +1,10 @@
+dataset,raw_rows,raw_exact_duplicate_rows,cleaned_rows,remaining_exact_duplicate_rows,rows_removed
+geolocation,1000163,261831,738332,0,261831
+order_items,112650,0,112650,0,0
+payments,103886,0,103886,0,0
+customers,99441,0,99441,0,0
+orders,99441,0,99441,0,0
+reviews,99224,0,99224,0,0
+products,32951,0,32951,0,0
+sellers,3095,0,3095,0,0
+category_translation,71,0,71,0,0

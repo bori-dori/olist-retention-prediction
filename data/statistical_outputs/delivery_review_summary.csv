@@ -1,0 +1,3 @@
+is_late_delivery,orders,mean_review_score,median_review_score,standard_deviation,low_review_rate,five_star_rate,delivery_group
+False,89812,4.248816045368844,5.0,1.1973689405812271,0.10405068365029171,0.6140827506346591,On time or early
+True,7661,2.566505678109907,2.0,1.6578149983636166,0.5398773006134969,0.22203367706565721,Late

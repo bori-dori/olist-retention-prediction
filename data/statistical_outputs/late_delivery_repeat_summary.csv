@@ -1,0 +1,3 @@
+is_late_delivery,customers,repeat_customers,repeat_purchase_rate,delivery_group
+False,67574,789,0.011676088436380856,On time or early
+True,6151,52,0.008453909933344172,Late

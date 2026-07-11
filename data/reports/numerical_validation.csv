@@ -1,0 +1,10 @@
+dataset,column,rule,invalid_rows
+order_items,price,price must be greater than zero,0
+order_items,freight_value,freight value must be non-negative,0
+payments,payment_value,payment value must be non-negative,0
+payments,payment_installments,installments must be greater than zero,2
+reviews,review_score,review score must be between 1 and 5,0
+products,product_weight_g,product_weight_g must be greater than zero when present,4
+products,product_length_cm,product_length_cm must be greater than zero when present,0
+products,product_height_cm,product_height_cm must be greater than zero when present,0
+products,product_width_cm,product_width_cm must be greater than zero when present,0

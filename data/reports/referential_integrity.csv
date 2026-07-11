@@ -1,0 +1,7 @@
+relationship,unmatched_rows
+orders.customer_id → customers.customer_id,0
+order_items.order_id → orders.order_id,0
+payments.order_id → orders.order_id,0
+reviews.order_id → orders.order_id,0
+order_items.product_id → products.product_id,0
+order_items.seller_id → sellers.seller_id,0

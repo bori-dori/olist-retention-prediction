@@ -1,0 +1,3 @@
+uses_installments,orders,mean_product_revenue,median_product_revenue,standard_deviation,payment_group
+False,47613,100.15968327977653,59.99,171.93512729641293,No installments
+True,50585,172.48913254917466,110.0,233.8474862158082,Installments

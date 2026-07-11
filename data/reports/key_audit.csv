@@ -1,0 +1,8 @@
+dataset,key_columns,total_rows,missing_key_rows,rows_with_duplicate_keys,unique_key_combinations
+customers,customer_id,99441,0,0,99441
+orders,order_id,99441,0,0,99441
+products,product_id,32951,0,0,32951
+sellers,seller_id,3095,0,0,3095
+order_items,"order_id, order_item_id",112650,0,0,112650
+payments,"order_id, payment_sequential",103886,0,0,103886
+category_translation,product_category_name,71,0,0,71

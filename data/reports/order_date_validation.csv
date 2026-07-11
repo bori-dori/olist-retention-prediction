@@ -1,0 +1,5 @@
+check,invalid_rows
+approval_before_purchase,0
+carrier_before_purchase,166
+customer_delivery_before_purchase,0
+customer_delivery_before_carrier,23

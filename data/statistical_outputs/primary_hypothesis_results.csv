@@ -1,0 +1,6 @@
+hypothesis,test,raw_p_value,holm_adjusted_p_value,effect_size,effect_size_type,reject_null_after_correction,conclusion
+H1: Late delivery lowers review score,One-sided Mann–Whitney U,0.0,0.0,-0.5390785545716918,Rank-biserial correlation,True,Statistically significant
+H2: Freight burden lowers review score,One-sided Spearman correlation,5.326198179515922e-19,1.5978594538547766e-18,-0.028271858227034628,Spearman correlation,True,Statistically significant
+H3: Installments increase order value,One-sided Mann–Whitney U,0.0,0.0,0.35510156149423744,Rank-biserial correlation,True,Statistically significant
+H4: Repeat rate differs by category,Chi-square test of independence,0.00032952760998783724,0.0006590552199756745,0.030660478345551526,Cramér's V,True,Statistically significant
+H5: Late delivery lowers repeat rate,One-sided two-proportion z-test,0.011355189438908314,0.011355189438908314,-0.0032221785030366844,Absolute proportion difference,True,Statistically significant
